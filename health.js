@@ -1,0 +1,1 @@
+module.exports = (req, res) => res.status(200).json({ ok: true, service: 'Tech Spark AI Agent 19', apiConfigured: !!process.env.GEMINI_API_KEY, model: process.env.GEMINI_MODEL || 'gemini-2.5-flash' });
